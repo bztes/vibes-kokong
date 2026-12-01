@@ -8,7 +8,7 @@
 	const status = $derived(await getSignupStatus());
 </script>
 
-<svelte:head><title>Sign in · ESP Case Designer</title></svelte:head>
+<svelte:head><title>Sign in · Kokong</title></svelte:head>
 
 <div class={c.root()}>
 	<div class="px-6 pt-6">

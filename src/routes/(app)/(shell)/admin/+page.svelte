@@ -35,7 +35,7 @@
 	}
 </script>
 
-<svelte:head><title>Admin · ESP Case Designer</title></svelte:head>
+<svelte:head><title>Admin · Kokong</title></svelte:head>
 
 <div class="mb-8">
 	<h1 class="text-2xl font-semibold tracking-tight">Administration</h1>

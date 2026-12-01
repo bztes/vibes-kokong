@@ -133,7 +133,7 @@ export function to3mf(parts: PrintPart[], title = 'case'): Uint8Array {
 	const model = `<?xml version="1.0" encoding="UTF-8"?>
 <model unit="millimeter" xml:lang="en-US" xmlns="http://schemas.microsoft.com/3dmanufacturing/core/2015/02">
 <metadata name="Title">${escapeXml(title)}</metadata>
-<metadata name="Application">ESP Case Designer</metadata>
+<metadata name="Application">Kokong</metadata>
 <resources>${objects.join('\n')}</resources>
 <build>${items.join('')}</build>
 </model>`;

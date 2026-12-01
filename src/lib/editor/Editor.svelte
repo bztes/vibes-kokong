@@ -189,7 +189,7 @@
 </script>
 
 <svelte:head>
-	<title>{editor.name || 'Untitled case'} · ESP Case Designer</title>
+	<title>{editor.name || 'Untitled case'} · Kokong</title>
 </svelte:head>
 
 <svelte:window

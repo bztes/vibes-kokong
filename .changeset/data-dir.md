@@ -1,5 +1,5 @@
 ---
-'@bztes/vibes-mcuc': minor
+'@bztes/vibes-kokong': minor
 ---
 
 Replace `DATABASE_URL` with `DATA_DIR`

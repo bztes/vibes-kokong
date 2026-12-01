@@ -13,7 +13,7 @@
 	let passwordSaved = $state(false);
 </script>
 
-<svelte:head><title>Settings · ESP Case Designer</title></svelte:head>
+<svelte:head><title>Settings · Kokong</title></svelte:head>
 
 <div class="mb-8">
 	<h1 class="text-2xl font-semibold tracking-tight">Settings</h1>

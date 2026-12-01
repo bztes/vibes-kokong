@@ -14,7 +14,7 @@ export type LocalProject = {
 	updatedAt: number;
 };
 
-const PREFIX = 'mcuc:project:';
+const PREFIX = 'kokong:project:';
 
 const LocalProjectSchema = v.object({
 	id: v.pipe(v.string(), v.uuid()),

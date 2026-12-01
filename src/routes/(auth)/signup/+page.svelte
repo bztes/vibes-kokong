@@ -8,7 +8,7 @@
 	const status = $derived(await getSignupStatus());
 </script>
 
-<svelte:head><title>Sign up · ESP Case Designer</title></svelte:head>
+<svelte:head><title>Sign up · Kokong</title></svelte:head>
 
 <div class={c.root()}>
 	{#if status.open}

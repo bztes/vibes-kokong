@@ -6,5 +6,5 @@
 	<span class="flex size-7 items-center justify-center rounded-md bg-zinc-900 text-white">
 		<Layers class="size-4" />
 	</span>
-	ESP Case Designer
+	Kokong
 </span>

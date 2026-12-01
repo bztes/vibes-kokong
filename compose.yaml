@@ -1,13 +1,13 @@
 # Settings go into a .env file next to this file, see .env.example.
 
 services:
-  mcuc:
-    image: ghcr.io/bztes/vibes-mcuc:latest
+  kokong:
+    image: ghcr.io/bztes/vibes-kokong:latest
     restart: unless-stopped
     environment:
       - ORIGIN
     ports:
       - '3000:3000'
     volumes:
-      # Persistent Mcuc state: the SQLite database (local.db)
+      # Persistent Kokong state: the SQLite database (local.db)
       - ${DATA_DIR:-./data}:/data
